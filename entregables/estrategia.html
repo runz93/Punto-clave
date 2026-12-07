@@ -12,7 +12,8 @@
   h3 { font-size: 11pt; margin: 14px 0 6px; color: #12507a; }
   p { margin: 5px 0; }
   .sub { color: #52606d; font-size: 10pt; margin-bottom: 14px; }
-  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 8.8pt; page-break-inside: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 8.8pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
   th { background: #0b3d5c; color: #fff; text-align: left; padding: 5px 6px; }
   td { border-bottom: 1px solid #d9e2ec; padding: 4px 6px; vertical-align: top; }
   tr:nth-child(even) td { background: #f5f8fa; }
@@ -59,9 +60,10 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 <div class="box key">
 <b>Resumen.</b> El problema principal no es el impuesto, es el <b>riesgo laboral</b>: hoy los doctores emiten RxH a dos empresas del mismo dueño, con contratos idénticos titulados “contrato <i>de trabajo</i>”. La estrategia:
 <ol>
-<li><b>Clasificar a cada doctor</b> con el flujo de la página 2: planilla REMYPE, factura, alquiler de sillón o locación con RxH.</li>
+<li><b>Clasificar a cada doctor</b> con el flujo de la sección 3: planilla REMYPE, factura, alquiler de sillón o locación con RxH.</li>
 <li><b>Un solo contrato por doctor</b>, con la empresa donde atiende más. Los costos compartidos entre las empresas se distribuyen mediante un consorcio o un contrato entre ellas, nunca con RxH alternados.</li>
 <li><b>El dueño:</b> sueldo de planilla a valor de mercado por la gerencia, y RxH solo por los tratamientos que él mismo realiza.</li>
+<li><b>Corregir ya el contrato vigente</b> (sección 2): tiene errores de copia, una cláusula de terminación que solo favorece a la empresa, un arbitraje que no se puede aplicar y no define el pago por pacientes particulares.</li>
 <li><b>Sustentar las dos empresas</b> (particulares y seguros) con un motivo de negocio real, y vigilar los límites del REMYPE y del RMT, que se calculan sumando las ventas del grupo.</li>
 </ol>
 </div>
@@ -79,6 +81,8 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 <table>
 <tr><th style="width:34%">Hallazgo</th><th style="width:16%">Riesgo</th><th>Por qué importa</th></tr>
 <tr><td>El contrato se titula “Contrato <b>de trabajo</b> por locación de servicios”</td><td>Alto</td><td>El propio título sugiere una relación laboral. Ante SUNAFIL o un juez es prueba en contra de la clínica.</td></tr>
+<tr><td>El tarifario del contrato de MC Implantes es <b>solo para seguros</b>, aunque esa empresa atiende particulares</td><td>Alto</td><td>El pago por pacientes particulares queda sin definir, y la empresa que firma no coincide con la que atiende seguros (ver sección 2).</td></tr>
+<tr><td>Resolución sin causa solo a favor de la empresa, con renuncia del doctor a todo reclamo</td><td>Alto</td><td>Se parece al poder de despido de un empleador. Es un indicio de subordinación.</td></tr>
 <tr><td>Dice “servicios <b>no personales</b>”</td><td>Medio</td><td>Es un término del sector público. Muestra que el contrato es una plantilla genérica y no está adaptado al caso.</td></tr>
 <tr><td>Un mismo doctor tiene contratos idénticos con las dos empresas</td><td>Alto</td><td>Respalda el argumento de <b>grupo de empresas / empleador único</b>: ambas empresas responderían solidariamente.</td></tr>
 <tr><td>RxH mensuales y continuos a la misma empresa</td><td>Medio</td><td>No hay ninguna ley que lo convierta en planilla a los 3 o 4 meses, pero <b>SUNAT genera alertas</b> y SUNAFIL revisa los RxH de los últimos 3 periodos.</td></tr>
@@ -86,8 +90,33 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 <tr><td>Dos empresas MYPE del mismo dueño</td><td>Por revisar</td><td>Para el REMYPE y el RMT se <b>suman las ventas del grupo</b>. Si juntas superan 150 UIT, ninguna puede estar como microempresa.</td></tr>
 </table>
 
+<h2>2. Revisión del contrato actual (MC Implantes, vigencia dic 2026 – mar 2027)</h2>
+<p>Se revisó el contrato de locación de servicios que está por firmarse (RUC 20602438555). <b>La base es buena</b>: pago por procedimiento con tarifario, liquidación mensual firmada por ambas partes y pago contra RxH. Pero tiene errores que hay que corregir antes de firmar.</p>
+
+<table>
+<tr><th style="width:15%">Cláusula</th><th style="width:9%">Nivel</th><th style="width:36%">Problema</th><th>Corrección</th></tr>
+<tr><td>Título</td><td>🔴 Grave</td><td>“Contrato <b>de trabajo</b> por locación de servicios”</td><td>“Contrato de Locación de Servicios”</td></tr>
+<tr><td>Introducción</td><td>🔴 Grave</td><td>“servicios <b>no personales</b>” (término del sector público)</td><td>“servicios profesionales independientes, conforme a los arts. 1764 y siguientes del Código Civil”</td></tr>
+<tr><td>4ª Monto</td><td>🔴 Grave</td><td>El tarifario se aplica <b>“únicamente a pacientes con cobertura de seguros”</b>, pero MC Implantes atiende <b>particulares</b>. El contrato no dice cuánto se le paga al doctor por un paciente particular</td><td>Agregar la retribución por particulares (% o tarifa), o pasar este tarifario al contrato de Cornejo Dental (seguros)</td></tr>
+<tr><td>5ª a) Resolución</td><td>🔴 Grave</td><td>Solo la empresa puede terminar el contrato <b>sin causa</b> y el doctor <b>renuncia a todo reclamo</b>. Es un poder de “despido libre” propio de un empleador, y la renuncia anticipada puede no ser válida</td><td>Resolución sin causa <b>para ambas partes</b>, con 15 días de aviso. Resolución inmediata por incumplimiento grave</td></tr>
+<tr><td>5ª b)</td><td>🔴 Grave</td><td>“acciones que corresponda ejercer <b>a la asociación</b>” (error de copia de otra plantilla)</td><td>“LA EMPRESA”</td></tr>
+<tr><td>8ª Controversias</td><td>🔴 Grave</td><td>Arbitraje sin institución, sin número de árbitros y sin sede. Dice “laudo inapelable”, pero el laudo <b>sí puede anularse</b> (DL 1071). Es muy caro para montos chicos</td><td>Trato directo, luego conciliación extrajudicial y luego juzgados de Lima. O arbitraje en la Cámara de Comercio de Lima con árbitro único</td></tr>
+<tr><td>Numeración</td><td>🟠 Forma</td><td>Se salta de la cláusula Quinta a la <b>Séptima</b></td><td>Renumerar</td></tr>
+<tr><td>Cierre</td><td>🟠 Forma</td><td>“no media <b>vacío</b> alguno”</td><td>“no media <b>vicio</b> alguno”</td></tr>
+<tr><td>4ª Rechazos</td><td>🟠 Redacción</td><td>Usa “En consecuencia” donde no corresponde. El “100% del valor del procedimiento” es ambiguo. El doctor no tiene plazo para corregir</td><td>“El monto del tarifario del LOCADOR”. Darle 5 días hábiles para corregir el expediente antes de descontar</td></tr>
+<tr><td>4ª Tarifario</td><td>🟠 Redacción</td><td>Las abreviaturas (E/S), (E), (R), (LP/M) no se definen</td><td>Agregar una leyenda al pie</td></tr>
+<tr><td>4ª Pago</td><td>🟠 Redacción</td><td>No dice en cuántos días se paga ni menciona la retención de 4ta categoría</td><td>“Dentro de los 10 días hábiles de presentado el RxH. Se retiene la renta de 4ta categoría cuando corresponda”</td></tr>
+<tr><td>7ª</td><td>🟠 Redacción</td><td>“realizado en <b>sus</b> instalaciones” es ambiguo</td><td>“en las instalaciones de LA EMPRESA”</td></tr>
+<tr><td>2ª Objeto</td><td>🟡 Suavizar</td><td>“Derivación obligatoria al especialista <b>designado por LA EMPRESA</b>” y “LA EMPRESA podrá asignar o reasignar” suenan a órdenes</td><td>“Conforme a los protocolos de derivación de LA EMPRESA, en coordinación con el paciente”</td></tr>
+<tr><td>Firmas</td><td>🟠 Forma</td><td>Faltan los nombres y documentos de quienes firman</td><td>Representante: nombre y DNI. Locador: nombre, DNI y COP</td></tr>
+</table>
+
+<div class="box warn"><b>Cláusulas que faltan</b> (son las que dan protección laboral): (1) independencia y disponibilidad informada por el doctor, (2) no exclusividad, (3) colegiatura COP y seguro de responsabilidad civil a cargo del doctor, (4) tributos a cargo del locador, (5) qué instalaciones y materiales pone cada parte, (6) confidencialidad, datos personales (Ley 29733) y custodia de la historia clínica, (7) no captación de pacientes durante el contrato y 6 meses después (no es lo mismo que exclusividad), (8) domicilios para notificaciones.</div>
+
+<div class="box ok"><b>Mantener:</b> el pago por procedimiento con liquidación firmada, las obligaciones profesionales a) a f), la aclaración de que atender pacientes no da exclusividad ni titularidad sobre ellos, el plazo determinado de 3 meses y la cláusula 7ª sobre complicaciones y reclamos.</div>
+
 <div class="pb"></div>
-<h2>2. Flujo de decisión: ¿cómo contratar a cada doctor?</h2>
+<h2>3. Flujo de decisión: ¿cómo contratar a cada doctor?</h2>
 <p class="small">Se aplica a cada doctor, actual o nuevo. Se responde según <b>cómo trabaja en la práctica</b>, no según lo que dice su contrato (principio de primacía de la realidad).</p>
 
 <div class="flow">
@@ -134,11 +163,11 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
     <div class="r"><b>DOS CONTRATOS DIFERENCIADOS</b>Uno por empresa, con redacción propia. Ninguno menciona a la otra empresa.</div>
   </div>
   <div class="row"><div class="down">NO (atiende sobre todo en una)</div></div>
-  <div class="row"><div class="final"><b>UN SOLO CONTRATO</b> con la empresa principal. Si atiende algunos pacientes de la otra empresa, el costo se le traslada mediante el consorcio o el contrato entre empresas (sección 4).<br><b>Nunca</b> alternar RxH entre las dos empresas para “cortar” los meses.</div></div>
+  <div class="row"><div class="final"><b>UN SOLO CONTRATO</b> con la empresa principal. Si atiende algunos pacientes de la otra empresa, el costo se le traslada mediante el consorcio o el contrato entre empresas (sección 5).<br><b>Nunca</b> alternar RxH entre las dos empresas para “cortar” los meses.</div></div>
 </div>
 
 <div class="pb"></div>
-<h2>3. Comparación de esquemas para los doctores</h2>
+<h2>4. Comparación de esquemas para los doctores</h2>
 <table>
 <tr><th style="width:17%">Esquema</th><th style="width:18%">Costo para la clínica</th><th style="width:22%">Carga para el doctor</th><th style="width:13%">Riesgo laboral</th><th>Cuándo usarlo</th></tr>
 <tr><td><b>Locación (RxH)</b></td><td>100. Sin IGV. Se retiene 8% si el recibo supera S/ 1,500</td><td>Muy baja: deducción de 20% + 7 UIT y escala progresiva (≈2% con S/ 6k al mes)</td><td>Medio</td><td>Doctores generales con autonomía real</td></tr>
@@ -167,7 +196,7 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 <li>Plazo determinado (6 o 12 meses), renovable con una adenda que actualice las condiciones.</li>
 </ul>
 
-<h2>4. Relación entre las dos empresas</h2>
+<h2>5. Relación entre las dos empresas</h2>
 <p>Cornejo Dental y MC Implantes son <b>partes vinculadas</b>: todo lo que se cobren entre ellas debe tener contrato, sustento y <b>valor de mercado</b>. Para trasladarse costos compartidos (doctores, personal, local, equipos) hay dos formas:</p>
 <table>
 <tr><th style="width:26%">Mecanismo</th><th>Ventaja</th><th>Desventaja</th></tr>
@@ -178,7 +207,7 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 
 <div class="box key"><b>Por qué conviene mantener dos empresas.</b> En el RMT, las primeras 15 UIT de utilidad (unos S/ 82,500) pagan <b>10%</b> en vez de 29.5%. Con dos empresas ese tramo se aprovecha dos veces: <b>unos S/ 16 mil de ahorro al año</b>. Para que SUNAT lo acepte (norma XVI), hay que documentar el motivo de negocio: particulares y EPS por separado, sedes y personal propios.</div>
 
-<h2>5. Remuneración del dueño (Mharlov Cornejo)</h2>
+<h2>6. Remuneración del dueño (Mharlov Cornejo)</h2>
 <table>
 <tr><th style="width:24%">Concepto</th><th style="width:30%">Hoy</th><th>Recomendado</th></tr>
 <tr><td>Gerencia</td><td>Planilla con S/ 2,000 en una sola empresa</td><td>Planilla a <b>valor de mercado</b> por la gerencia, repartida entre las dos empresas según el trabajo real en cada una. Es gasto deducible al 29.5%, y él tributa con escala progresiva más 7 UIT y hasta 3 UIT de gastos personales deducibles</td></tr>
@@ -187,18 +216,19 @@ Contratación de odontólogos, remuneración del titular y relación entre empre
 </table>
 <div class="box warn"><b>Cuidados.</b> (1) Si emite RxH a la misma empresa donde está en planilla, SUNAT los reclasifica como 5ta categoría: el impuesto anual casi no cambia, pero sí la retención. Conviene que sus RxH vayan a la empresa donde <b>no</b> está en planilla. (2) En la EIRL, la remuneración del titular solo es deducible hasta el valor de mercado (art. 37, inc. n, LIR). El exceso se trata como dividendo.</div>
 
-<h2>6. Controles MYPE (REMYPE y RMT)</h2>
+<h2>7. Controles MYPE (REMYPE y RMT)</h2>
 <ul>
 <li><b>REMYPE:</b> confirmar que las dos empresas estén inscritas en el registro del Ministerio de Trabajo. Las ventas del grupo se suman: si juntas superan <b>150 UIT (unos S/ 825 mil)</b>, ninguna puede estar como micro, solo como pequeña empresa.</li>
 <li><b>RMT:</b> límite de 1,700 UIT de ventas sumando las vinculadas. El pago a cuenta es de 1% hasta 300 UIT de ventas de cada empresa.</li>
 <li>No pasar a trabajadores del régimen general al REMYPE para reducirles beneficios: los beneficios que ya tienen se conservan.</li>
 </ul>
 
-<h2>7. Plan de acción</h2>
+<h2>8. Plan de acción</h2>
 <table>
 <tr><th style="width:16%">Plazo</th><th>Acción</th><th style="width:20%">Responsable</th></tr>
+<tr><td><b>Semana 1</b></td><td><b>Corregir el contrato vigente</b> según la sección 2 y firmar una adenda o un contrato nuevo antes de la primera liquidación de enero de 2027</td><td>Abogado / gerencia</td></tr>
 <tr><td><b>Semana 1–2</b></td><td>Reunir las ventas anuales de cada empresa, el estado del REMYPE y el RMT, y la lista de doctores con su ingreso mensual, antigüedad y forma real de trabajo</td><td>Administración / contador</td></tr>
-<tr><td><b>Semana 2–3</b></td><td>Aplicar el flujo de la sección 2 a cada doctor y calcular la contingencia de cada uno: beneficios + EsSalud + multa vs. costo en planilla REMYPE</td><td>Contador</td></tr>
+<tr><td><b>Semana 2–3</b></td><td>Aplicar el flujo de la sección 3 a cada doctor y calcular la contingencia de cada uno: beneficios + EsSalud + multa vs. costo en planilla REMYPE</td><td>Contador</td></tr>
 <tr><td><b>Semana 3–4</b></td><td>Redactar los contratos nuevos: locación corregida, alquiler de sillón, servicios con factura y contrato o consorcio entre empresas</td><td>Abogado laboralista</td></tr>
 <tr><td><b>Mes 2</b></td><td>Firmar los contratos nuevos, pasar a planilla REMYPE a quienes corresponda y ajustar el sueldo del dueño</td><td>Gerencia</td></tr>
 <tr><td><b>Mes 2–3</b></td><td>Cambiar la práctica diaria: agenda por disponibilidad, sin memorandos, liquidaciones por producción y archivo de pruebas de autonomía</td><td>Administración</td></tr>
